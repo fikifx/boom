@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html class="light" lang="id">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Pantai Boom | Wisata Ikonik & Modern Banyuwangi</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#eebd2b",
+                        "sunset-orange": "#f97316",
+                        "ocean-deep": "#0f172a",
+                        "background-light": "#fcfaf7",
+                        "background-dark": "#0f172a",
+                        "ocean-blue": "#1e40af"
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer base {
+            body {
+                font-family: "Plus Jakarta Sans", sans-serif;
+            }
+            h1, h2, h3 {
+                font-family: "Playfair Display", serif;
+            }
+        }
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            background-color: rgba(255, 255, 255, 0.9);
+        }
+        .dark .glass-nav {
+            background-color: rgba(15, 23, 42, 0.9);
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(15, 23, 42, 0.3) 0%, rgba(15, 23, 42, 0.8) 100%);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-ocean-deep dark:text-slate-100 transition-colors duration-300">
+
+    <!-- NAVIGATION -->
+    <nav class="sticky top-0 z-50 glass-nav border-b border-solid border-slate-200 dark:border-slate-800">
+        <div class="max-w-[1280px] mx-auto px-6 lg:px-20 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="size-8 text-sunset-orange">
+                    <svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M24 45.8096C19.6865 45.8096 15.4698 44.5305 11.8832 42.134C8.29667 39.7376 5.50128 36.3314 3.85056 32.3462C2.19985 28.361 1.76794 23.9758 2.60947 19.7452C3.451 15.5145 5.52816 11.6284 8.57829 8.5783C11.6284 5.52817 15.5145 3.45101 19.7452 2.60948C23.9758 1.76795 28.361 2.19986 32.3462 3.85057C36.3314 5.50129 39.7376 8.29668 42.134 11.8833C44.5305 15.4698 45.8096 19.6865 45.8096 24L24 24L24 45.8096Z"></path>
+                    </svg>
+                </div>
+                <h2 class="text-xl font-bold tracking-tight font-serif">Pantai Boom</h2>
+            </div>
+            <div class="hidden lg:flex flex-1 justify-center gap-8">
+                <a class="text-sm font-semibold hover:text-sunset-orange transition-colors" href="#">Beranda</a>
+                <a class="text-sm font-semibold hover:text-sunset-orange transition-colors" href="#sejarah">Sejarah</a>
+                <a class="text-sm font-semibold hover:text-sunset-orange transition-colors" href="#atraksi">Atraksi</a>
+                <a class="text-sm font-semibold hover:text-sunset-orange transition-colors" href="#galeri">Galeri</a>
+                <a class="text-sm font-semibold hover:text-sunset-orange transition-colors" href="#ulasan">Ulasan</a>
+                <a class="text-sm font-semibold hover:text-sunset-orange transition-colors" href="#rencana">Rencana Kunjungan</a>
+            </div>
+            <div class="flex items-center gap-4">
+                <button class="bg-ocean-blue hover:bg-ocean-deep text-white px-6 py-2 rounded-full font-bold text-sm transition-all shadow-lg">
+                    Jelajahi
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="w-full">
+        <!-- HERO SECTION -->
+        <section class="relative px-4 lg:px-10 py-6 max-w-[1440px] mx-auto">
+            <div class="relative min-h-[700px] flex flex-col items-center justify-center overflow-hidden rounded-[2rem] p-8 text-center shadow-2xl">
+                <div class="absolute inset-0 bg-cover bg-center transition-transform duration-1000" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAtZHoFRYnOjCSMFxqV0YAOgYCyiXA9ttX7Rt9puQiSgi_jZTxrmHbKUUgBDaWBcSh8N0_G7_wGOUzGyrjH-paSh3DwCD_ynzjWnDbC35BHOHqbG3T0YcFh3WdnLo8E1cMeO9ERc5-EJEaGw_NJewIh_bRE4zHkst7TSpZ__LG6ha47ccQlUrAo9xJ9peV5xqNawCrfzo0EinT7hiSzC32vSYFKUi5Xytq7N6r5HFb4oWMJ90gGz7LmOGQTD4aRpS7WcR3t63q_7MY");'></div>
+                <div class="absolute inset-0 hero-gradient"></div>
+                <div class="relative z-10 flex flex-col gap-6 max-w-[900px]">
+                    <span class="text-primary font-bold tracking-[0.2em] uppercase text-sm">Wisata Ikonik Banyuwangi</span>
+                    <h1 class="text-white text-5xl md:text-7xl font-extrabold leading-tight">
+                        Sambut Pesona Matahari Terbit di Pantai Boom
+                    </h1>
+                    <p class="text-white/90 text-lg md:text-xl font-medium leading-relaxed max-w-3xl mx-auto">
+                        Nikmati perpaduan harmoni sejarah maritim dan kemegahan arsitektur modern di gerbang timur Pulau Jawa.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 mt-8 justify-center">
+                        <a href="#rencana" class="min-w-[200px] bg-primary hover:bg-white text-ocean-deep px-8 py-4 rounded-full font-bold text-center text-base transition-all transform hover:scale-105 shadow-xl">
+                            Mulai Petualangan
+                        </a>
+                        <button class="min-w-[200px] bg-white/10 backdrop-blur-md border border-white/30 text-white px-8 py-4 rounded-full font-bold text-base transition-all hover:bg-white/20">
+                            Lihat Video
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEJARAH SECTION -->
+        <section id="sejarah" class="px-6 lg:px-20 py-24 max-w-[1280px] mx-auto overflow-hidden">
+            <div class="flex flex-col lg:flex-row gap-16 items-center">
+                <div class="flex-1 space-y-8">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sunset-orange/10 text-sunset-orange text-xs font-bold uppercase tracking-widest">
+                        <span class="material-symbols-outlined text-sm">history_edu</span>
+                        Jejak Sejarah &amp; Transformasi
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-bold text-ocean-deep dark:text-white leading-[1.2]">
+                        Dari Pelabuhan Kuno Menjadi Destinasi Internasional
+                    </h2>
+                    <div class="space-y-4 text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+                        <p>
+                            Dahulu dikenal sebagai pelabuhan utama sejak era kolonial, Pantai Boom menyimpan sejarah panjang perdagangan rempah dan komoditas di ujung timur Jawa. Dermaga bersejarah ini pernah menjadi saksi bisu kejayaan maritim Nusantara sebelum bertransformasi sepenuhnya.
+                        </p>
+                        <p>
+                            Kini, melalui revitalisasi yang apik, Pantai Boom telah bersalin rupa menjadi pusat wisata modern yang elegan. Kehadiran jembatan spiral yang ikonik menjadi simbol kemajuan tanpa melupakan akar sejarahnya sebagai pintu masuk strategis Selat Bali.
+                        </p>
+                    </div>
+                    <div class="grid grid-cols-2 gap-8 pt-4 border-t border-slate-200 dark:border-slate-800">
+                        <div>
+                            <h4 class="text-4xl font-bold text-sunset-orange">Abad 18</h4>
+                            <p class="text-sm font-medium opacity-60 mt-1 uppercase tracking-tighter">Awal Kejayaan Maritim</p>
+                        </div>
+                        <div>
+                            <h4 class="text-4xl font-bold text-sunset-orange">Modern</h4>
+                            <p class="text-sm font-medium opacity-60 mt-1 uppercase tracking-tighter">Ikon Pariwisata Jawa Timur</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex-1 w-full relative">
+                    <div class="absolute -top-10 -right-10 w-64 h-64 bg-primary/20 rounded-full blur-3xl"></div>
+                    <div class="relative group">
+                        <div class="absolute -inset-4 bg-ocean-blue/5 rounded-3xl -rotate-2"></div>
+                        <div class="relative w-full aspect-[4/3] bg-center bg-cover rounded-2xl shadow-2xl overflow-hidden" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBSBBdYI2kfPryxERur_cNNt43w5gEGzmnFgWKjQOeYFfNWuD5LbRRWYwF38Vbpg_dY99ip4m4J2WEkeIkOQ8MPIKj24jn2xRms1y7UC7GqYZ7x__ioAhXo3pMfh8MIXmBtPocn4PeiZKjYRUGgRjMuSP3glc84Xwf698pt_nx90wnwmEJ6kKaOg8aDAwvD8wCSMXxMmOxQ-3Mtl_IJBVHiWHRRHwCbTu3OB3IZWKWugRxx_snnUkgWM82xfsoIFfSxJ9V0tYROVqE");'>
+                            <div class="absolute inset-0 bg-gradient-to-t from-ocean-deep/40 to-transparent"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ATRAKSI SECTION -->
+        <section class="bg-slate-50 dark:bg-slate-900/50 py-24" id="atraksi">
+            <div class="max-w-[1280px] mx-auto px-6 lg:px-20">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+                    <div class="space-y-4">
+                        <h2 class="text-4xl font-bold">Pengalaman Tak Terlupakan</h2>
+                        <p class="text-slate-600 dark:text-slate-400 max-w-[600px] text-lg">Setiap sudut Pantai Boom menawarkan cerita dan keindahan yang berbeda, mulai dari fajar hingga senja tiba.</p>
+                    </div>
+                    <button class="flex items-center gap-2 text-sunset-orange font-bold hover:gap-4 transition-all uppercase text-sm tracking-widest">
+                        Lihat Semua Atraksi <span class="material-symbols-outlined">arrow_right_alt</span>
+                    </button>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="group flex flex-col bg-white dark:bg-slate-800 rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-slate-100 dark:border-slate-700">
+                        <div class="relative h-72 overflow-hidden">
+                            <div class="absolute inset-0 bg-center bg-cover transition-transform duration-700 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBzmm-qY190bVZA-Y1-RsvVRqi7Zhdyb0Nb-3acMxsjzxlT0J3iY3YAG_bDQIunljJRmds1o5sdrK4LT_GM9eX3wvMKOPTHnxU1rnHFQYRfUi38evdMaP0_tqGv3GH5h4zhlfV5UPx9yUnH6TImzvsNUqGIVtGgTjW2GG5nQya4d9a9ebKuL1Tl8Pm8uv4aaonI-X8LD1hoQLRgKhsPHIKaXeo-Jnqs0wceecqV3v6qVXGt1oeegeqMehzPsN05uRrpxgOVzkLNEr8");'></div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                            <div class="absolute top-4 left-4 bg-white/90 dark:bg-ocean-deep/80 backdrop-blur px-4 py-1.5 rounded-full text-[10px] font-bold uppercase tracking-widest text-sunset-orange">Alam</div>
+                        </div>
+                        <div class="p-8 space-y-4">
+                            <h3 class="text-2xl font-bold">Pesona Matahari Terbit</h3>
+                            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                                Saksikan momen magis saat mentari pagi menyapa Selat Bali, menghiasi langit dengan gradasi warna emas dan jingga yang memukau.
+                            </p>
+                            <div class="pt-2 flex items-center text-ocean-blue font-bold text-xs uppercase tracking-widest gap-2 cursor-pointer group-hover:text-sunset-orange transition-colors">
+                                Selengkapnya <span class="material-symbols-outlined text-sm">trending_flat</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="group flex flex-col bg-white dark:bg-slate-800 rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-slate-100 dark:border-slate-700">
+                        <div class="relative h-72 overflow-hidden">
+                            <div class="absolute inset-0 bg-center bg-cover transition-transform duration-700 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB8g2BPiMzfe6-x0jchuC4A2zXWWsYR96VUF-Y7aqcgO1MFNOqulbSIRP9_8X27Ir7GE9GfzvaqEmilzNVXwNPiPVdVjRp0EYOz3qCfBo1Y0hocUKLLnoabFS1zXUgrZRusSbSzIb83Dtp6FFh15wOibiVGRfQbp4a9JlbLW-5B5yv0d9yyAO9mdWUHcXp5brz7q4xuuGgl5RXcCYyOPPHtbM0nA5EZCG2V0bU9du0MTTUu07xKVO4ecHjlaSuiS0Lm1A8X5GnNB-I");'></div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                            <div class="absolute top-4 left-4 bg-white/90 dark:bg-ocean-deep/80 backdrop-blur px-4 py-1.5 rounded-full text-[10px] font-bold uppercase tracking-widest text-sunset-orange">Gastronomi</div>
+                        </div>
+                        <div class="p-8 space-y-4">
+                            <h3 class="text-2xl font-bold">Pusat Kuliner Pesisir</h3>
+                            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                                Nikmati hidangan laut segar khas Banyuwangi seperti Rujak Soto dan Ikan Bakar sembari ditemani hembusan angin laut yang menyejukkan.
+                            </p>
+                            <div class="pt-2 flex items-center text-ocean-blue font-bold text-xs uppercase tracking-widest gap-2 cursor-pointer group-hover:text-sunset-orange transition-colors">
+                                Lihat Menu <span class="material-symbols-outlined text-sm">trending_flat</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="group flex flex-col bg-white dark:bg-slate-800 rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-slate-100 dark:border-slate-700">
+                        <div class="relative h-72 overflow-hidden">
+                            <div class="absolute inset-0 bg-center bg-cover transition-transform duration-700 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAVu8i8Jv0BV-KP7IcvKuei-m0wCNk94FAo07lY23z7rKC1tUBtNo-HJYI4eFr-lpJ8oPZ9VEtcNWpnIVA5JupYr8JOjRMsTzI4-UhDSnjZ8wwEhLanY_wtQp4z1YATS7QEm6b1iLbwSwsQdnKe2H8fahX6ijIoFKavJOUrQRc4jVn27ualPuZhd-T0HQJ92s4wwZ_z4OD48qwEoFunSdAF9cTxWTz0lEA8DBUYmgyoHOOXzmG4NnMaBiKonQsMFgasYGOEP8GCsF4");'></div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                            <div class="absolute top-4 left-4 bg-white/90 dark:bg-ocean-deep/80 backdrop-blur px-4 py-1.5 rounded-full text-[10px] font-bold uppercase tracking-widest text-sunset-orange">Fotografi</div>
+                        </div>
+                        <div class="p-8 space-y-4">
+                            <h3 class="text-2xl font-bold">Spot Foto Instagenic</h3>
+                            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                                Abadikan momen spesial di jembatan spiral ikonik yang artistik, latar belakang sempurna untuk melengkapi galeri media sosial Anda.
+                            </p>
+                            <div class="pt-2 flex items-center text-ocean-blue font-bold text-xs uppercase tracking-widest gap-2 cursor-pointer group-hover:text-sunset-orange transition-colors">
+                                Lihat Galeri <span class="material-symbols-outlined text-sm">trending_flat</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERI SECTION (Unified) -->
+        <section id="galeri" class="px-6 lg:px-20 py-24 max-w-[1280px] mx-auto overflow-hidden">
+            <div class="flex flex-wrap justify-between gap-3 mb-12">
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-4xl md:text-5xl font-bold text-ocean-deep dark:text-white leading-[1.2]">Galeri Visual</h2>
+                    <p class="text-slate-600 dark:text-slate-300 text-lg font-normal leading-normal">Resapi keindahan matahari terbit berwarna keemasan dan suasana dermaga Pantai Boom yang menawan.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Image Cards from Gallery snippet -->
+                <div class="bg-cover bg-center flex flex-col gap-3 rounded-2xl justify-end p-6 aspect-[4/5] relative group overflow-hidden shadow-lg" style='background-image: linear-gradient(0deg, rgba(15, 23, 42, 0.8) 0%, rgba(0, 0, 0, 0) 50%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuADxlemRev9-kBepzDkuxX5MYdYKU8bxDhuqOvf5cRO7yrWN0aRZTuKWenhvzFWEFCZiMw359IBuwO2n-ee5pGPvLVUjHXaD3vcETAONy2Xoyaays26Q-oVaKrSnC679o23QXi5wR13aRPd1C0uyW3fZwyOsk5zTVMcgIG3lzhnz9NFWbGhwcX1kmZB7tFwtMF9rKE65pd6ey1GhIeTIdu15r3Bk4ofAZVYBC8MypYuO6U6OY0cxQEDfy0QKO-bfO1hGfGxrq_-g40");'>
+                    <p class="text-white text-lg font-bold">Matahari Terbit di Boom</p>
+                    <span class="material-symbols-outlined absolute top-4 right-4 text-white opacity-0 group-hover:opacity-100 transition-opacity">photo_library</span>
+                </div>
+                <div class="bg-cover bg-center flex flex-col gap-3 rounded-2xl justify-end p-6 aspect-[4/5] relative group overflow-hidden shadow-lg" style='background-image: linear-gradient(0deg, rgba(15, 23, 42, 0.8) 0%, rgba(0, 0, 0, 0) 50%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBoW0fpueANu46y11feU4uC4FU0Izz5RiafWKQPJeMxEVr6p214aPlqEBj9JCqJk9Hvq0oxVc0dJ_b_pkOR21E6NORS7xNQqsN9b-ghRfoNVu0VYHoqML-9MjX7XXnO_8Gsme3pflLFJsbwYs5gjabX5gXF_9aZyewmpyNPK378nmegJhKnrRyvjCP0MFBBmBi4oF9bFfTeq_wwJvAg9IKHXmf9qxID89Sc-kxypC4vWvwOapM3iJz8xKhC_-ztmyaMYxw5-dqB2Ho");'>
+                    <p class="text-white text-lg font-bold">Jembatan Spiral Ikonik</p>
+                    <span class="material-symbols-outlined absolute top-4 right-4 text-white opacity-0 group-hover:opacity-100 transition-opacity">play_circle</span>
+                </div>
+                <div class="bg-cover bg-center flex flex-col gap-3 rounded-2xl justify-end p-6 aspect-[4/5] relative group overflow-hidden shadow-lg" style='background-image: linear-gradient(0deg, rgba(15, 23, 42, 0.8) 0%, rgba(0, 0, 0, 0) 50%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuB9JJEUUuYsEBHFMUG5DbYcFM1G5pljkoFNdMUgbUuILpqf0xcf-ZW-WuPntKUkRgHaTB60DPRrMgeSC6pefybqddftWer-tiBuv_vdlBch9-3WsG04-WgUZpdfCQB8PCTRJIbRqBCpBP6E72ykGnCX-xx8yANyJTK-oTKqA70K1xCPop-aicLwfMgO7xbe5lnUCZGmTOVhETtQV5QoOqKSsd25qlTzn29g-a8DuqSCr0KyOnIl9RhF_gRIcThcW5DRwGYPuNvblfw");'>
+                    <p class="text-white text-lg font-bold">Deretan Perahu Nelayan</p>
+                </div>
+                <div class="bg-cover bg-center flex flex-col gap-3 rounded-2xl justify-end p-6 aspect-[4/5] relative group overflow-hidden shadow-lg" style='background-image: linear-gradient(0deg, rgba(15, 23, 42, 0.8) 0%, rgba(0, 0, 0, 0) 50%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBd8s3R6rpTnnVjElxOe8eqsBQSB7z0TC4J2AHlm2ZjRykYNX0gxvFuy3uT7hu81SYj3VR3-cgIuD_V7eijufmOJfif1GsI6AjOAV7dHRAQi3j6V3JNW_LVqKI0NZR5vstGRVagH5lP04KiG0RIo6aSirqy_9HNsvUjp4EbEb9eWiABLQx0FgBdyk3_lINU9COOrsqkesplm0O-ySlfaQCOKwlG32RjNjtCfw8FNq-adll7hF4kVcHv1UFs0cXbOjMGB1TYaFOejxw");'>
+                    <p class="text-white text-lg font-bold">Lampu Kuning Dermaga</p>
+                </div>
+                <div class="bg-cover bg-center flex flex-col gap-3 rounded-2xl justify-end p-6 aspect-[4/5] relative group overflow-hidden shadow-lg" style='background-image: linear-gradient(0deg, rgba(15, 23, 42, 0.8) 0%, rgba(0, 0, 0, 0) 50%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCK-ha7x3W1QLMOZnDjpxvHO0szIy7DE3qmQUowV6oKJRZi4xgLUFNeq3z1od3DcjaURke-U8_HGBvGYAHTXbMXfXb7FHIyb5-A1araQUrh8hZhh_9oawL0IsPKBt5t9Tm1IZuN9NjGjwiS_83CC8cTWqlvKOPRhbn0BzcqlcWQJyLgGyF3uMSvCx-n-tAll2_WCNwmrrL6DbeHWVoQNIutG0jSWN0vKh-urCM2BJuBABXwkHU5LCkJE8PYz0JDr-ZSTUc_PyX5oow");'>
+                    <p class="text-white text-lg font-bold">Jalan Setapak Wisatawan</p>
+                </div>
+                <div class="bg-cover bg-center flex flex-col gap-3 rounded-2xl justify-end p-6 aspect-[4/5] relative group overflow-hidden shadow-lg" style='background-image: linear-gradient(0deg, rgba(15, 23, 42, 0.8) 0%, rgba(0, 0, 0, 0) 50%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAWNxHlP3LQd2O_5jf-sQM6DgkIDlQdvexViZpEr72A6dVwbqZWTsewdmlfOua26Fn2HuhGXp3qN_eYhT6wbIqBXBwxZC1gPL4FWMT3VVI6ROb_p2v87EWAxJr_ct5vfVLd7ewDyh8YpZFqmQ7xVqHcBsuPQgD3edCZK9ZMb81YDM6hh9xbX8YKQhDWD6Ul8QjlFO_GcagO1SAJttTd6gdk8nrnYuHUZaXHOJQxV7g0JUcXntA98qCTKnf-28voT0IYoltIxyClivc");'>
+                    <p class="text-white text-lg font-bold">Cakrawala Selat Bali</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ULASAN SECTION -->
+        <section id="ulasan" class="bg-white dark:bg-slate-900/30 py-24">
+            <div class="max-w-[1280px] mx-auto px-6 lg:px-20">
+                <div class="flex items-center justify-between mb-12">
+                    <h2 class="text-4xl font-bold">Suara Pengunjung</h2>
+                    <button class="text-sunset-orange text-sm font-bold flex items-center gap-1 hover:underline">
+                        Lihat Semua 1.2rb Ulasan
+                        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </button>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="flex flex-col gap-6 p-8 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 shadow-sm">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center">
+                                <span class="material-symbols-outlined text-primary text-2xl">person</span>
+                            </div>
+                            <div class="flex-1">
+                                <p class="font-bold">Amelia Sari</p>
+                                <div class="flex text-primary">
+                                    <span class="material-symbols-outlined text-[16px] fill-current">star</span>
+                                    <span class="material-symbols-outlined text-[16px] fill-current">star</span>
+                                    <span class="material-symbols-outlined text-[16px] fill-current">star</span>
+                                    <span class="material-symbols-outlined text-[16px] fill-current">star</span>
+                                    <span class="material-symbols-outlined text-[16px] fill-current">star</span>
+                                </div>
+                            </div>
+                            <p class="text-xs text-slate-500">2 hari yang lalu</p>
+                        </div>
+                        <p class="text-lg leading-relaxed italic text-slate-600 dark:text-slate-300">
+                            "Pemandangan sunset di sini benar-benar luar biasa indah. Cahaya lampu kuning di sepanjang dermaga saat senja memberikan suasana yang sangat nyaman dan modern. Tempat yang wajib dikunjungi di Banyuwangi!"
+                        </p>
+                    </div>
+                    <div class="flex flex-col gap-6 p-8 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 shadow-sm">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center">
+                                <span class="material-symbols-outlined text-primary text-2xl">person</span>
+                            </div>
+                            <div class="flex-1">
+                                <p class="font-bold">Budi Santoso</p>
+                                <div class="flex text-primary">
+                                    <span class="material-symbols-outlined text-[16px] fill-current">star</span>
+                                    <span class="material-symbols-outlined text-[16px] fill-current">star</span>
+                                    <span class="material-symbols-outlined text-[16px] fill-current">star</span>
+                                    <span class="material-symbols-outlined text-[16px] fill-current">star</span>
+                                    <span class="material-symbols-outlined text-[16px]">star_half</span>
+                                </div>
+                            </div>
+                            <p class="text-xs text-slate-500">1 minggu yang lalu</p>
+                        </div>
+                        <p class="text-lg leading-relaxed italic text-slate-600 dark:text-slate-300">
+                            "Area yang sangat nyaman untuk bersantai bersama keluarga. Fasilitasnya bersih dan jembatan spiralnya sangat ikonik untuk berfoto. Angin lautnya sejuk, bikin betah berlama-lama di sini."
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RENCANA KUNJUNGAN SECTION -->
+        <section id="rencana" class="px-6 lg:px-20 py-24 max-w-[1280px] mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <!-- Travel Guide & Tips -->
+                <div class="lg:col-span-12 mb-12">
+                    <div class="bg-ocean-deep rounded-[3rem] overflow-hidden relative flex flex-col lg:flex-row shadow-2xl border border-white/10">
+                        <div class="absolute top-0 right-0 w-full h-full bg-[radial-gradient(circle_at_top_right,rgba(249,115,22,0.15),transparent_50%)] pointer-events-none"></div>
+                        <div class="flex-1 p-12 lg:p-20 z-10 flex flex-col justify-center gap-8">
+                            <h2 class="text-4xl lg:text-5xl font-bold text-white leading-tight">Panduan Perjalanan Anda</h2>
+                            <p class="text-white/70 text-lg leading-relaxed max-w-md">Rencana Kunjungan & Aktivitas: Jelajahi keindahan ikonik pesisir Banyuwangi.</p>
+                            <div class="flex flex-wrap gap-4 mt-2">
+                                <button class="bg-primary hover:bg-white text-ocean-deep font-bold px-10 py-4 rounded-full transition-all transform hover:scale-105">Petunjuk Arah</button>
+                                <button class="bg-white/10 text-white font-bold px-10 py-4 rounded-full border border-white/20 hover:bg-white/20 transition-all backdrop-blur">Unduh Panduan</button>
+                            </div>
+                        </div>
+                        <div class="hidden lg:block flex-1 min-h-[500px] bg-center bg-cover opacity-80" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBPOvYrlDTNnj3f9AXhNACycv80Ga8NVQnYxF2dQiW-CdJa5_eEmGA8h7gsR2Dt3d_9me5nBYePh2uMVGSP_aXbC1cITud2T7nyHbfnHfZ20P-UAO8iBQ-duYnUZeYU0dSjB6xq7Jf4-WtnJNnNzZ8qHiRrgngoHu7FjCtkHsiSOkFLWYxSTc_Nb-Uo489SHHbQqsIEgr8tJ-20jVTPnoUVEwzGzEWAFkqw2Z5fWGAjEBe8zbSW0VAcGREslwcCP3rRQPM5sRqM3XU");'>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map and Details -->
+                <div class="lg:col-span-7 space-y-8">
+                    <!-- Weather Card -->
+                    <div class="flex items-center justify-between p-8 bg-white dark:bg-slate-800 rounded-3xl shadow-lg border border-slate-200 dark:border-slate-700">
+                        <div class="flex items-center gap-6">
+                            <span class="material-symbols-outlined text-primary text-5xl">light_mode</span>
+                            <div>
+                                <div class="text-3xl font-bold">29°C</div>
+                                <div class="text-sm text-slate-500 font-medium">Cerah Berawan • Banyuwangi</div>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-xs uppercase tracking-wider font-bold text-slate-400">Kelembapan</div>
+                            <div class="text-xl font-bold text-ocean-blue">68%</div>
+                        </div>
+                    </div>
+
+                    <!-- Map Container -->
+                    <div class="min-h-[500px] flex flex-col bg-white dark:bg-slate-800 rounded-[2.5rem] overflow-hidden shadow-2xl border border-slate-200 dark:border-slate-700">
+                        <div class="p-6 border-b border-slate-100 dark:border-slate-700 flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-sunset-orange">location_on</span>
+                                <span class="font-bold text-ocean-deep dark:text-white">Lokasi Pantai Boom</span>
+                            </div>
+                            <div class="px-3 py-1 bg-slate-100 dark:bg-slate-900 rounded-full text-[10px] font-bold tracking-widest uppercase">8.2173° S, 114.3853° E</div>
+                        </div>
+                        <div class="relative flex-1 bg-cover bg-center group" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCBSCOKMhRi-a2So3PI-eLmU76fSIrrhREumhSxLg6yhNT98jnozG0d1CxALJ3oGbKMlf4_8UhL4Pn55wDkUZ26DCsXOloPmj7ZiAetb8bhIr45aHJQ7--tXbE0xmusiM4aTcrM3j03zmakgbWfFmhAolmbxBmLtPFZxYUBh5d3P3wT1DvWTC-SMhqQHS2to7rMaeD2B_l71Zx9mBVBiq0gD6in_omXZGP_93HR62M-8oxNdx8SMvHv-EpZ32VVreUkBhRfb9dEgQE");'>
+                            <div class="absolute inset-0 bg-black/5"></div>
+                            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+                                <span class="material-symbols-outlined text-primary text-6xl drop-shadow-[0_10px_10px_rgba(0,0,0,0.5)] animate-bounce">location_on</span>
+                            </div>
+                        </div>
+                        <div class="p-6 bg-slate-50 dark:bg-slate-900/50">
+                            <button class="w-full flex items-center justify-center gap-3 bg-ocean-blue hover:bg-ocean-deep text-white font-bold py-5 rounded-2xl transition-all shadow-xl">
+                                <span class="material-symbols-outlined">directions</span>
+                                Buka di Google Maps
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ticket & Info Cards -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="bg-white dark:bg-slate-800 p-8 rounded-3xl shadow-lg border border-slate-200 dark:border-slate-700">
+                        <h3 class="font-bold text-xl mb-6 flex items-center gap-3">
+                            <span class="material-symbols-outlined text-sunset-orange">confirmation_number</span>
+                            Informasi Tiket
+                        </h3>
+                        <div class="space-y-4">
+                            <div class="flex justify-between items-center py-3 border-b border-slate-50 dark:border-slate-700">
+                                <span class="text-slate-500 font-medium">Wisatawan Domestik</span>
+                                <span class="font-bold text-ocean-deep dark:text-white">Rp 5.000</span>
+                            </div>
+                            <div class="flex justify-between items-center py-3 border-b border-slate-50 dark:border-slate-700">
+                                <span class="text-slate-500 font-medium">Wisatawan Mancanegara</span>
+                                <span class="font-bold text-ocean-deep dark:text-white">Rp 25.000</span>
+                            </div>
+                            <div class="flex justify-between items-center py-3">
+                                <span class="text-slate-500 font-medium">Parkir (Motor/Mobil)</span>
+                                <span class="font-bold text-ocean-deep dark:text-white">Rp 2k - 5k</span>
+                            </div>
+                        </div>
+                        <button class="w-full mt-8 bg-primary/20 text-ocean-deep dark:text-primary font-bold py-4 rounded-xl border border-primary/30 hover:bg-primary/30 transition-all">
+                            Beli Tiket Online
+                        </button>
+                    </div>
+
+                    <div class="bg-white dark:bg-slate-800 p-8 rounded-3xl shadow-lg border border-slate-200 dark:border-slate-700">
+                        <h3 class="font-bold text-xl mb-6 flex items-center gap-3">
+                            <span class="material-symbols-outlined text-sunset-orange">schedule</span>
+                            Jam Operasional
+                        </h3>
+                        <div class="flex items-center gap-3 text-green-600 font-bold mb-4 bg-green-50 dark:bg-green-900/20 px-4 py-2 rounded-full w-fit">
+                            <span class="w-2.5 h-2.5 rounded-full bg-green-600 animate-pulse"></span>
+                            Buka Sekarang
+                        </div>
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-sm font-medium">
+                                <span class="text-slate-500">Setiap Hari</span>
+                                <span class="text-ocean-deep dark:text-white">04:00 - 22:00 WIB</span>
+                            </div>
+                            <p class="text-xs text-slate-400 italic mt-4 font-medium leading-relaxed">*Akses khusus berkendara untuk melihat matahari terbit dimulai pukul 04:00 pagi melalui gerbang utama.</p>
+                        </div>
+                    </div>
+
+                    <!-- Marketing Banner -->
+                    <div class="bg-primary rounded-3xl p-8 text-ocean-deep shadow-xl flex flex-col gap-4 relative overflow-hidden group">
+                        <div class="absolute -right-10 -bottom-10 opacity-10 group-hover:scale-110 transition-transform duration-500">
+                            <span class="material-symbols-outlined text-[150px]">camera_alt</span>
+                        </div>
+                        <p class="font-black text-2xl leading-tight relative">Ikuti Kontes Foto!</p>
+                        <p class="text-sm font-medium leading-relaxed relative opacity-80">Kirim foto terbaikmu di Pantai Boom dan dapatkan kesempatan memenangkan paket wisata eksklusif.</p>
+                        <button class="bg-ocean-deep text-white font-bold py-3 px-6 rounded-xl text-sm mt-2 hover:bg-ocean-blue transition-all w-fit relative">
+                            Ikuti Sekarang
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER (Unified) -->
+    <footer class="bg-white dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 py-16">
+        <div class="max-w-[1280px] mx-auto px-6 lg:px-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+            <div class="space-y-6">
+                <div class="flex items-center gap-3">
+                    <div class="size-8 text-sunset-orange">
+                        <svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M24 45.8096C19.6865 45.8096 15.4698 44.5305 11.8832 42.134C8.29667 39.7376 5.50128 36.3314 3.85056 32.3462C2.19985 28.361 1.76794 23.9758 2.60947 19.7452C3.451 15.5145 5.52816 11.6284 8.57829 8.5783C11.6284 5.52817 15.5145 3.45101 19.7452 2.60948C23.9758 1.76795 28.361 2.19986 32.3462 3.85057C36.3314 5.50129 39.7376 8.29668 42.134 11.8833C44.5305 15.4698 45.8096 19.6865 45.8096 24L24 24L24 45.8096Z"></path>
+                        </svg>
+                    </div>
+                    <span class="text-2xl font-bold font-serif">Pantai Boom</span>
+                </div>
+                <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+                    Nikmati kemewahan alam dan sejarah di pesisir timur Banyuwangi. Perpaduan sempurna antara budaya, sejarah, dan keindahan alam.
+                </p>
+            </div>
+            <div class="space-y-6">
+                <h4 class="font-bold text-sm uppercase tracking-widest text-sunset-orange">Tautan Cepat</h4>
+                <ul class="space-y-3 text-sm text-slate-600 dark:text-slate-400">
+                    <li><a class="hover:text-sunset-orange transition-colors" href="#">Tentang Kami</a></li>
+                    <li><a class="hover:text-sunset-orange transition-colors" href="#">Kalender Acara</a></li>
+                    <li><a class="hover:text-sunset-orange transition-colors" href="#">Informasi Tiket</a></li>
+                    <li><a class="hover:text-sunset-orange transition-colors" href="#">Hubungi Kami</a></li>
+                </ul>
+            </div>
+            <div class="space-y-6">
+                <h4 class="font-bold text-sm uppercase tracking-widest text-sunset-orange">Lokasi</h4>
+                <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Kampung Mandar, Kec. Banyuwangi,<br/>
+                    Kabupaten Banyuwangi, Jawa Timur,<br/>
+                    Indonesia
+                </p>
+            </div>
+            <div class="space-y-6">
+                <h4 class="font-bold text-sm uppercase tracking-widest text-sunset-orange">Media Sosial</h4>
+                <div class="flex gap-4">
+                    <a class="size-12 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center hover:bg-sunset-orange hover:text-white transition-all shadow-sm" href="#">
+                        <span class="material-symbols-outlined text-xl">share</span>
+                    </a>
+                    <a class="size-12 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center hover:bg-sunset-orange hover:text-white transition-all shadow-sm" href="#">
+                        <span class="material-symbols-outlined text-xl">camera_alt</span>
+                    </a>
+                    <a class="size-12 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center hover:bg-sunset-orange hover:text-white transition-all shadow-sm" href="#">
+                        <span class="material-symbols-outlined text-xl">map</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-[1280px] mx-auto px-6 lg:px-20 mt-16 pt-8 border-t border-slate-200 dark:border-slate-800 text-center">
+            <p class="text-xs text-slate-500 uppercase tracking-widest font-medium">© 2024 Wisata Pantai Boom Banyuwangi. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
